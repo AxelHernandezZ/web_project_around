@@ -125,7 +125,8 @@ cardLikeButtons.forEach((button) => {
   });
 });
 */
-//Evento para el boton like - Dinamico. / Lee el evento y lo compara con lo requerido para realizar la accion
+//Evento para el boton like - Dinamico.
+//Lee el evento y lo compara con lo requerido para realizar la accion
 imgContainer.addEventListener("click", function (evt) {
   if (evt.target.classList.contains("elements__grid-card-footer-icon")) {
     toggleLike(evt.target);

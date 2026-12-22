@@ -33,13 +33,26 @@
     margin: 0;
   }
 
+  .elements__grid-card-header {
+    position: relative;
+  }
+
+  .elements__grid-card-header-trash-icon {
+    position: absolute;
+    top: 18px;
+    right: 15px;
+  }
+
   .elements__grid-card-image {
     height: 282px;
     width: 282px;
 
     object-fit: cover;
   }
-
+  .elements_grid-card-delete¨ {
+    height: 200px;
+    width: 200px;
+  }
   .elements__grid-card-footer {
     height: 79px;
     width: 282px;
@@ -107,12 +120,30 @@
     overflow: hidden;
   }
 
+  .elements__grid-card-header {
+    position: relative;
+  }
+
+  .elements__grid-card-header-trash-icon {
+    position: absolute;
+    top: 18px;
+    right: 15px;
+  }
   .image__grid-card-header {
     height: 282px;
     width: 282px;
     margin: 0;
   }
 
+  .elements__grid-card-header {
+    position: relative;
+  }
+
+  .elements__grid-card-header-trash-icon {
+    position: absolute;
+    top: 18px;
+    right: 15px;
+  }
   .elements__grid-card-image {
     height: 282px;
     width: 282px;
@@ -184,6 +215,16 @@
     height: 282px;
     width: 282px;
     margin: 0;
+  }
+
+  .elements__grid-card-header {
+    position: relative;
+  }
+
+  .elements__grid-card-header-trash-icon {
+    position: absolute;
+    top: 18px;
+    right: 15px;
   }
 
   .elements__grid-card-image {
@@ -258,7 +299,15 @@
     width: 282px;
     margin: 0;
   }
+  .elements__grid-card-header {
+    position: relative;
+  }
 
+  .elements__grid-card-header-trash-icon {
+    position: absolute;
+    top: 18px;
+    right: 15px;
+  }
   .elements__grid-card-image {
     height: 282px;
     width: 282px;
